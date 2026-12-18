@@ -63,7 +63,8 @@ I also develop AI-assisted workflow prototypes for UK retail and property operat
 
 ## Education and certifications
 
-- **MSc Data Science**, London South Bank University, 2024.
+- **MSc AI in Bussiness and Innovation (Extended with Professional Practice)**, The University of LAW, 2026 - 2029 (expected).
+-  **MSc Data Science**, London South Bank University, 2024.
 - **Microsoft Certified: Azure Administrator Associate**, 2026.
 - **AWS Certified Solutions Architect – Associate**, 2026.
 - **Microsoft Certified: Power BI Data Analyst Associate**.
